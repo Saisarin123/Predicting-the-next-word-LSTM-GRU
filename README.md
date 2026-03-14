@@ -1,1 +1,1 @@
-# Predicting-the-next-word-LSTM-GRU
+# Predicting-the-next-word-LSTM
